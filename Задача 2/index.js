@@ -52,3 +52,4 @@ document.getElementById("deliveryForm").addEventListener("submit", function (e) 
     // Очистка формы
     document.getElementById("deliveryForm").reset();
 });
+

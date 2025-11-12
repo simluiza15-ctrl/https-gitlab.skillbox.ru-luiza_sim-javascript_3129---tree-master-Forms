@@ -25,3 +25,4 @@ select.addEventListener("change", function () {
     const color = select.value;
     card.style.backgroundColor = color;
 });
+

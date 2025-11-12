@@ -47,3 +47,5 @@ document.getElementById("surveyForm").addEventListener("submit", function (e) {
     <p><strong>Дополнительные комментарии:</strong> ${comments || "Нет комментариев"}</p>
   `;
 });
+
+
