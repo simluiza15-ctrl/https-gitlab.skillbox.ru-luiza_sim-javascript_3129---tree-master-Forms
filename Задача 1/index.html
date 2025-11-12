@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Форма опроса</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Форма опроса</h2>
+
+        <form id="surveyForm">
+            <!-- Имя -->
+            <label for="name">Имя пользователя:</label>
+            <input type="text" id="name" placeholder="Введите имя">
+            <div id="nameError" class="error"></div>
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="example@mail.ru">
+            <div id="emailError" class="error"></div>
+
+            <!-- Пол -->
+            <label>Пол:</label>
+            <input type="radio" name="gender" value="Мужской"> Мужской
+            <input type="radio" name="gender" value="Женский"> Женский
+
+            <!-- Оценка -->
+            <label>Оценка сервиса:</label>
+            <input type="range" id="rating" min="1" max="10" value="5" oninput="ratingValue.textContent = this.value">
+            <span id="ratingValue">5</span>
+
+            <!-- Интересы -->
+            <label>Интересы пользователя:</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="interests" value="Спорт"> Спорт</label>
+                <label><input type="checkbox" name="interests" value="Музыка"> Музыка</label>
+                <label><input type="checkbox" name="interests" value="Путешествия"> Путешествия</label>
+                <label><input type="checkbox" name="interests" value="Кино"> Кино</label>
+            </div>
+
+            <!-- Комментарии -->
+            <label for="comments">Дополнительные комментарии:</label>
+            <textarea id="comments" placeholder="Ваш комментарий..."></textarea>
+
+            <!-- Кнопка -->
+            <button type="submit">Отправить</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
